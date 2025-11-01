@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Infrastructure Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <h1>🚀 DevOps Infrastructure Dashboard</h1>
+            <p>Infrastructure as Code with Terraform & Docker</p>
+        </header>
+
+        <div class="container">
+            <div class="status-grid">
+                <div class="status-card">
+                    <h3>🌐 Web Server</h3>
+                    <div class="status-indicator online"></div>
+                    <p>Status: Online</p>
+                    <p>Port: 8081</p>
+                </div>
+
+                <div class="status-card">
+                    <h3>🗄️ Database</h3>
+                    <div class="status-indicator online"></div>
+                    <p>Status: Online</p>
+                    <p>Port: 3306</p>
+                </div>
+
+                <div class="status-card">
+                    <h3>📊 Monitoring</h3>
+                    <div class="status-indicator online"></div>
+                    <p>Status: Online</p>
+                    <p>Port: 9090</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>System Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Environment:</strong> <span id="environment">dev</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Project:</strong> <span id="project">terraform-docker-demo</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Created By:</strong> Terraform
+                    </div>
+                    <div class="info-item">
+                        <strong>Deployment Time:</strong> <span id="deployment-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-stack">
+                <h2>Technology Stack</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">Terraform</div>
+                    <div class="tech-item">Docker</div>
+                    <div class="tech-item">Nginx</div>
+                    <div class="tech-item">MySQL</div>
+                    <div class="tech-item">Prometheus</div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <h2>Quick Actions</h2>
+                <div class="button-group">
+                    <button onclick="showDatabaseInfo()" class="btn btn-primary">Database Info</button>
+                    <button onclick="viewLogs()" class="btn btn-secondary">View Logs</button>
+                    <button onclick="refreshStatus()" class="btn btn-success">Refresh Status</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showDatabaseInfo() {
+            alert('Database Information:\n\nHost: localhost\nPort: 3306\nDatabase: terraform_demo\nUser: terraform_user\nStatus: Connected');
+        }
+
+        function viewLogs() {
+            alert('Container Logs:\n\nWeb Server: Running on port 8081\nDatabase: MySQL 8.0 running\nMonitoring: Prometheus active\n\nAll containers are healthy!');
+        }
+
+        function refreshStatus() {
+            alert('Status Refreshed!\n\nAll services are operational:\n✅ Web Server: Online\n✅ Database: Online\n✅ Monitoring: Online\n\nLast updated: ' + new Date().toLocaleTimeString());
+        }
+
+        // Update deployment time
+        document.getElementById('deployment-time').textContent = new Date().toLocaleString();
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+# Terraform Variables File for Docker Demo
+# Copy this file to terraform.tfvars and update the values
+
+# Environment Configuration
+environment = "dev"
+
+# Project Configuration
+project_name = "terraform-docker-demo"
+
+# Port Configuration
+web_port = 8080
+db_port = 3306
+monitoring_port = 9090
+
+# Database Configuration
+db_name = "terraform_demo"
+db_user = "terraform_user"
+db_password = "terraform_password"
+
+# Tags
+tags = {
+  Project     = "Terraform-Docker-Demo"
+  ManagedBy   = "Terraform"
+  Environment = "dev"
+  Cost        = "FREE"
+  Purpose     = "Case-Study-Demo"
+}
+
